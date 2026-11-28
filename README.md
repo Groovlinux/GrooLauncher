@@ -1,7 +1,8 @@
+[README.md](https://github.com/user-attachments/files/35549582/README.md)
 # GrooLauncher (그루 런처)
 
 현장 엔지니어, IT 관리자, 그리고 실무자를 위한 **무설치(Portable) 통합 유틸리티 런처**입니다.  
-별도의 설치 과정 없이 압축을 풀고 `GrooLauncher.exe`만 실행하면 13종의 실무·시스템 도구를 한곳에서 바로 사용할 수 있습니다.
+별도의 설치 과정 없이 압축을 풀고 `GrooLauncher.exe`만 실행하면 14종의 실무·시스템 도구를 한곳에서 바로 사용할 수 있습니다.
 
 ---
 
@@ -15,28 +16,29 @@
 
 ---
 
-## 포함 프로그램 목록 (13종)
+## 포함 프로그램 목록 (14종)
 
 ### GROO 도구
 | 프로그램 | 설명 | 비고 |
 | :--- | :--- | :--- |
-| **GrooCAM** | 카메라 검사 및 영상 모니터링 도구 | Windows x64/x86 |
-| **PdfStudioLite** | 경량 PDF 뷰어 및 편집 유틸리티 | Windows x64/x86 |
-| **PLC분석기** | PLC(Mitsubishi QPLC Works2, LS-XGK XG5000) 프로그램 분석 도구 | Windows 10 이상 |
-| **Groo DWG Viewer** | CAD 도면(DWG / DXF) 경량 뷰어 | Windows x64/x86 |
-| **GrooCapture** | 화면 캡처 및 이미지 저장 도구 | Windows x64/x86 |
-| **GrooFileFinder** | 빠른 파일 및 폴더 검색 도구 | Windows x64/x86 |
-| **TreeInfoCopy** | 폴더 구조(트리) 정보 복사 도구 | Windows x64/x86 |
+| **GrooCAM** | 카메라 검사 및 영상 모니터링 도구 | Windows 10 이상 (x64) |
+| **PdfStudioLite** | 경량 PDF 뷰어 및 편집 유틸리티 | |
+| **PLC분석기** | PLC(QPLC, LS) 프로그램 분석 도구 | Windows 10 이상 |
+| **Groo DWG Viewer** | CAD 도면(DWG / DXF) 경량 뷰어 | |
+| **GrooCapture** | 화면 캡처 및 이미지 저장 도구 | |
+| **GrooFileFinder** | 빠른 파일 및 폴더 검색 도구 | |
+| **TreeInfoCopy** | 폴더 구조(트리) 정보 복사 도구 | |
 | **GROO WindowsTweaker** | 윈도우 최적화 및 시스템 설정 트윅 | 관리자 권한 권장 |
+| **GrooZipper** | 경량 파일 압축 및 압축 해제 도구 | |
 
 ### 시스템 / 유틸리티
 | 프로그램 | 설명 | 비고 |
 | :--- | :--- | :--- |
-| **DiskPulse** | 실시간 디스크 변경 사항 모니터링 | Windows x64/x86 |
-| **TreeInfo** | 디렉터리 용량 및 파일 트리 분석 | Windows x64/x86 |
-| **IDDT v2.6.1** | 네트워크/시스템 진단 유틸리티 | Windows x64/x86 |
-| **USB 안전 제거** | USB 저장장치 안전 제거 도구 | Windows x64/x86 |
-| **BGInfo** | 바탕화면 시스템 정보 표시 | Windows x64/x86 |
+| **DiskPulse** | 실시간 디스크 변경 사항 모니터링 | |
+| **TreeInfo** | 디렉터리 용량 및 파일 트리 분석 | |
+| **IDDT v2.6.1** | 네트워크/시스템 진단 유틸리티 | |
+| **USB 안전 제거** | USB 저장장치 안전 제거 도구 | |
+| **BGInfo** | 바탕화면 시스템 정보 표시 | |
 
 ---
 
@@ -59,7 +61,8 @@
 업무 시간 단축에 도움이 되셨다면 개발자에게 커피 한 잔을 후원해 주세요. 후원은 지속적인 업데이트와 신규 도구 개발에 큰 힘이 됩니다.
 
 - **후원 링크:** 
-    토스 1002-8728-9805 윤원규 
+    Toss 1002-8728-9805 윤원규  
+    Toss 010 6568 9895 윤원규 
 
 - **버그 제보 / 기능 요청:** 
      vlinux@empal.com 
